@@ -1,32 +1,54 @@
 import type { Metadata } from 'next';
 import Section from '@/components/Section';
+import Hero from '@/components/Hero';
+import WhatItIs from '@/components/WhatItIs';
+import GameLoop from '@/components/GameLoop';
+import MediaStrip from '@/components/MediaStrip';
+import EnterCanon from '@/components/EnterCanon';
+import PlaySection from '@/components/PlaySection';
+import NewsletterSection from '@/components/NewsletterSection';
 
 export const metadata: Metadata = {
-  title: 'Bagged Up - Game',
-  description: 'Play Bagged Up and explore the world of Fanhattan.',
+  title: 'Bagged Up — Pick\'em, Collectibles, and the Canon of Fanhattan',
+  description: 'Make picks, earn scraps, crack boxes, and unlock cards in the lore-driven world of Fanhattan.',
 };
 
 export default function Home() {
   return (
     <div className="min-h-screen">
-      <Section className="py-20">
-        <div className="text-center mb-16">
-          <h1 className="text-5xl md:text-6xl font-bold text-foreground mb-6">
-            Bagged Up
-          </h1>
-          <p className="text-xl text-foreground/70 max-w-2xl mx-auto">
-            Explore the world of Fanhattan. Discover districts, characters, and stories.
-          </p>
-        </div>
+      {/* Hero Section */}
+      <Section>
+        <Hero />
+      </Section>
 
-        <div id="play" className="scroll-mt-20 py-20">
-          <div className="text-center">
-            <h2 className="text-3xl font-bold text-foreground mb-4">Play / Download</h2>
-            <p className="text-lg text-foreground/70 mb-8">
-              Get started with Bagged Up today.
-            </p>
-          </div>
-        </div>
+      {/* What It Is Section */}
+      <Section>
+        <WhatItIs />
+      </Section>
+
+      {/* Game Loop Section */}
+      <Section>
+        <GameLoop />
+      </Section>
+
+      {/* Media Strip Section */}
+      <Section>
+        <MediaStrip />
+      </Section>
+
+      {/* Enter the Canon Section */}
+      <Section>
+        <EnterCanon />
+      </Section>
+
+      {/* Play Section */}
+      <Section>
+        <PlaySection />
+      </Section>
+
+      {/* Newsletter Section */}
+      <Section>
+        <NewsletterSection />
       </Section>
     </div>
   );
